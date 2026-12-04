@@ -122,14 +122,10 @@ img {
   align-items: center;
 }
 
-.amf-brand-mark img {
+.amf-footer-brand img {
   display: block;
-  height: 37px;
-  width: auto;
-}
-
-.amf-footer-brand span {
-  color: var(--amf-black);
+  width: 220px;
+  height: auto;
 }
 
 .amf-site-nav {
@@ -2546,8 +2542,8 @@ button.amf-admin-link {
     font-size: calc(16px + 2px);
   }
 
-  .amf-brand-mark img {
-    height: 30px;
+  .amf-footer-brand img {
+    width: 180px;
   }
 
   .amf-site-nav {
