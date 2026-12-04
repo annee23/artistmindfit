@@ -91,7 +91,7 @@ img {
   align-items: center;
   gap: 42px;
   min-height: 76px;
-  padding: 0 var(--amf-gutter);
+  padding: 0 max(var(--amf-gutter), calc((100% - var(--amf-max-width)) / 2));
   border-bottom: 1px solid rgba(23,23,23,.08);
   background: rgba(255,255,255,.94);
   backdrop-filter: blur(14px);
@@ -115,6 +115,17 @@ img {
 
 .amf-brand-mark span {
   color: var(--amf-point-text);
+}
+
+.amf-brand-mark {
+  display: inline-flex;
+  align-items: center;
+}
+
+.amf-brand-mark img {
+  display: block;
+  height: 37px;
+  width: auto;
 }
 
 .amf-footer-brand span {
@@ -2533,6 +2544,10 @@ button.amf-admin-link {
 
   .amf-brand-mark {
     font-size: calc(16px + 2px);
+  }
+
+  .amf-brand-mark img {
+    height: 30px;
   }
 
   .amf-site-nav {
