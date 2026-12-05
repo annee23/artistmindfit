@@ -113,10 +113,6 @@ img {
   white-space: nowrap;
 }
 
-.amf-brand-mark span {
-  color: var(--amf-point-text);
-}
-
 .amf-brand-mark {
   display: inline-flex;
   align-items: center;
@@ -126,6 +122,7 @@ img {
   display: block;
   width: 220px;
   height: auto;
+  transform: translateX(-16.65%);
 }
 
 .amf-site-nav {
@@ -226,7 +223,6 @@ img {
   color: var(--amf-black);
 }
 
-.amf-home-header .amf-brand-mark span,
 .amf-home-header .amf-site-nav a,
 .amf-home-header .amf-header-cta {
   color: inherit;
