@@ -120,7 +120,7 @@ img {
 
 .amf-footer-brand img {
   display: block;
-  width: 220px;
+  width: 150px;
   height: auto;
   transform: translateX(-16.65%);
 }
@@ -2539,7 +2539,7 @@ button.amf-admin-link {
   }
 
   .amf-footer-brand img {
-    width: 180px;
+    width: 120px;
   }
 
   .amf-site-nav {
