@@ -1147,6 +1147,10 @@ img {
   border-top: 1px solid rgba(23,23,23,.14);
 }
 
+.amf-detail-intro + .amf-program-part-heading {
+  border-top: 0;
+}
+
 .amf-program-part-heading h2 {
   margin: 16px 0 10px;
   font-size: calc(clamp(25px, 3vw, 38px) + 2px);
