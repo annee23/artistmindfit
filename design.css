@@ -204,10 +204,21 @@ img {
 }
 
 .amf-header-cta {
-  padding: 0 0 5px;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 0;
   border: 0;
-  border-bottom: 1px solid var(--amf-point);
   color: var(--amf-point-text);
+}
+
+.amf-header-cta::after {
+  position: absolute;
+  right: 0;
+  bottom: -5px;
+  left: 0;
+  border-bottom: 1px solid var(--amf-point);
+  content: "";
 }
 
 .amf-header-cta:hover {
@@ -228,9 +239,8 @@ img {
   color: inherit;
 }
 
-.amf-home-header .amf-header-cta {
+.amf-home-header .amf-header-cta::after {
   border-bottom-color: var(--amf-point);
-  color: var(--amf-point-text);
 }
 
 
